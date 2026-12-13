@@ -1,10 +1,10 @@
-# Customs Declaration Codec
+# Structured Document Codec
 
 [![C11](https://img.shields.io/badge/C-11-blue.svg)](https://en.wikipedia.org/wiki/C11_(C_standard_revision))
 [![CMake](https://img.shields.io/badge/CMake-3.14+-064F8C.svg)](https://cmake.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Encoder/decoder library for customs declaration data formats, targeting WCO Data Model XML, structured trade messages (EDIFACT), JSON interchange, and a compact binary format.
+Encoder/decoder library for structured documents, targeting XML, EDIFACT messages, JSON interchange and a compact binary format.
 
 > **Status (early stage):** the declaration model (`declaration.h`: create/clone/clear/validate) and format detection by file extension are implemented and tested. The XML, JSON, binary and EDIFACT encoders/decoders are **not implemented yet**: `codec_decode_file()` / `codec_encode_file()` are placeholders that return `TDC_OK` without reading or writing data.
 
@@ -14,7 +14,7 @@ Planned formats (none implemented yet, see Status above):
 
 | Format | Read | Write | Description |
 |--------|------|-------|-------------|
-| XML | Planned | Planned | WCO Data Model v3.x |
+| XML | Planned | Planned | Schema-driven |
 | JSON | Planned | Planned | Internal interchange format |
 | Binary | Planned | Planned | Compact format with CRC32 integrity |
 | EDIFACT | Planned | No | Segment-level parsing for CUSDEC messages |
