@@ -17,7 +17,7 @@ Planned formats (none implemented yet, see Status above):
 | XML | Planned | Planned | Schema-driven |
 | JSON | Planned | Planned | Internal interchange format |
 | Binary | Planned | Planned | Compact format with CRC32 integrity |
-| EDIFACT | Planned | No | Segment-level parsing for CUSDEC messages |
+| EDIFACT | Planned | No | Segment-level parsing |
 
 ## Build
 
