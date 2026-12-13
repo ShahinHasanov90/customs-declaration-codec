@@ -1,19 +1,23 @@
-# Customs Declaration Codec
+# Structured Document Codec
 
 [![C11](https://img.shields.io/badge/C-11-blue.svg)](https://en.wikipedia.org/wiki/C11_(C_standard_revision))
 [![CMake](https://img.shields.io/badge/CMake-3.14+-064F8C.svg)](https://cmake.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Encoder/decoder library for customs declaration data formats. Handles WCO Data Model XML serialization, structured trade message parsing, JSON interchange, and compact binary format. Designed for customs automation systems requiring high-throughput message processing.
+Encoder/decoder library for structured documents, targeting XML, EDIFACT messages, JSON interchange and a compact binary format.
+
+> **Status (early stage):** the declaration model (`declaration.h`: create/clone/clear/validate) and format detection by file extension are implemented and tested. The XML, JSON, binary and EDIFACT encoders/decoders are **not implemented yet**: `codec_decode_file()` / `codec_encode_file()` are placeholders that return `TDC_OK` without reading or writing data.
 
 ## Supported Formats
 
+Planned formats (none implemented yet, see Status above):
+
 | Format | Read | Write | Description |
 |--------|------|-------|-------------|
-| XML | Yes | Yes | WCO Data Model v3.x compliant |
-| JSON | Yes | Yes | Internal interchange format |
-| Binary | Yes | Yes | Compact format with CRC32 integrity |
-| EDIFACT | Yes | No | Segment-level parsing for CUSDEC messages |
+| XML | Planned | Planned | Schema-driven |
+| JSON | Planned | Planned | Internal interchange format |
+| Binary | Planned | Planned | Compact format with CRC32 integrity |
+| EDIFACT | Planned | No | Segment-level parsing |
 
 ## Build
 
@@ -24,6 +28,8 @@ make -j$(nproc)
 ```
 
 ## Usage
+
+Planned API (these functions do not exist yet):
 
 ```c
 #include "codec.h"
@@ -42,12 +48,13 @@ declaration_destroy(decl);
 
 ## Performance
 
-| Operation | Throughput |
-|-----------|-----------|
-| XML decode | ~50K declarations/sec |
-| JSON encode | ~200K declarations/sec |
-| Binary encode | ~500K declarations/sec |
-| Binary decode | ~800K declarations/sec |
+No benchmark numbers are published: the format codecs are not implemented yet, so there is nothing to measure. Throughput will be published with hardware, compiler flags, input size and a reproducible `make bench` once the codecs exist.
+
+## Testing
+
+```bash
+make test
+```
 
 ## License
 
