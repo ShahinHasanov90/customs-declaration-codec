@@ -5,7 +5,7 @@ int tests_run = 0, tests_passed = 0, tests_failed = 0;
 void test_codec(void);
 void test_declaration(void);
 int main(void) {
-    printf("Customs Declaration Codec - Tests\n");
+    printf("Trade Declaration Codec - Tests\n");
     test_declaration();
     test_codec();
     printf("\nResults: %d/%d passed\n", tests_passed, tests_run);

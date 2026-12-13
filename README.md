@@ -1,10 +1,10 @@
-# Customs Declaration Codec
+# Trade Declaration Codec
 
 [![C11](https://img.shields.io/badge/C-11-blue.svg)](https://en.wikipedia.org/wiki/C11_(C_standard_revision))
 [![CMake](https://img.shields.io/badge/CMake-3.14+-064F8C.svg)](https://cmake.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Encoder/decoder library for customs declaration data formats. Handles WCO Data Model XML serialization, structured trade message parsing, JSON interchange, and compact binary format. Designed for customs automation systems requiring high-throughput message processing.
+Encoder/decoder library for trade declaration data formats. Handles WCO Data Model XML serialization, structured trade message parsing, JSON interchange, and compact binary format. Designed for trade automation systems that process declaration messages in bulk.
 
 ## Supported Formats
 
@@ -42,12 +42,7 @@ declaration_destroy(decl);
 
 ## Performance
 
-| Operation | Throughput |
-|-----------|-----------|
-| XML decode | ~50K declarations/sec |
-| JSON encode | ~200K declarations/sec |
-| Binary encode | ~500K declarations/sec |
-| Binary decode | ~800K declarations/sec |
+No published benchmark yet.
 
 ## License
 

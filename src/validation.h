@@ -1,6 +1,6 @@
 /**
  * @file validation.h
- * @brief Field validation for customs declaration data.
+ * @brief Field validation for trade declaration data.
  *
  * Validates HS codes, ISO 3166 country codes, ISO 4217 currency codes,
  * date formats/ranges, and other WCO Data Model field constraints.
